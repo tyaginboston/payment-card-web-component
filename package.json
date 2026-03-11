@@ -1,0 +1,46 @@
+{
+  "name": "@plymouthrock/payment-card-input",
+  "version": "1.0.0",
+  "description": "A modern, framework-agnostic payment card input component built with Web Components. Features real-time validation, card type detection, and seamless integration with any framework.",
+  "type": "module",
+  "main": "./dist/payment-card.umd.js",
+  "module": "./dist/payment-card.js",
+  "exports": {
+    ".": {
+      "import": "./dist/payment-card.js",
+      "require": "./dist/payment-card.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:pages": "vite build --config vite.pages.config.js",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "payment",
+    "card",
+    "web-component",
+    "credit-card",
+    "framework-agnostic",
+    "payment-form",
+    "luhn-algorithm",
+    "vanilla-js",
+    "react",
+    "vue",
+    "angular"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tyaginboston/payment-card-web-component.git"
+  },
+  "homepage": "https://tyaginboston.github.io/payment-card-web-component/",
+  "devDependencies": {
+    "vite": "^5.0.11"
+  }
+}

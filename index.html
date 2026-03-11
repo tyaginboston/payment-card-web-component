@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Card Input - Demo</title>
+  <link rel="stylesheet" href="/demo.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>💳 Payment Card Input</h1>
+      <p>Framework-agnostic Web Component Demo</p>
+    </div>
+
+    <div class="demo-card">
+      <payment-card-input id="payment-component"></payment-card-input>
+
+      <div class="test-cards">
+        <h3>Test Card Numbers (all pass Luhn):</h3>
+        <ul>
+          <li>Visa: <code>4532015112830366</code></li>
+          <li>Mastercard: <code>5425233430109903</code></li>
+          <li>Amex: <code>374245455400126</code></li>
+          <li>Expiry: Any future date (e.g., <code>12/26</code>)</li>
+          <li>CVC: <code>123</code> (Visa/MC) or <code>1234</code> (Amex)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import the Web Component -->
+  <script type="module" src="/src/index.js"></script>
+</body>
+</html>
